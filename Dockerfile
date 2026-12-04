@@ -14,7 +14,7 @@ RUN npm run build
 # Build the exact engine required by Sendora, not Debian's system SQLite.
 # golang:1.27-trixie is go1.27.4, which fixes GO-2026-6859 (net/http
 # MaxBytesReader header race; go1.26 line was fixed in 1.26.11).
-FROM golang:1.27-trixie@sha256:430985542100b871e108ccc00e8dcc5eef08ca14ee5825e98ebf563d8ffec4ee AS sqlcipher
+FROM golang:1.27-trixie@sha256:0265811751813d84b20ece57dc7af6c2f9832595c5e8dc3d138f05aca9f9bf28 AS sqlcipher
 RUN apt-get update && apt-get install -y --no-install-recommends \
     build-essential ca-certificates curl libssl-dev pkg-config tcl \
     && rm -rf /var/lib/apt/lists/*
