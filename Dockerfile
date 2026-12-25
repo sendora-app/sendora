@@ -70,7 +70,7 @@ RUN sqlcipher :memory: 'PRAGMA cipher_version;' | grep '^4\.20\.0 ' \
     && ldd /sendora | grep -q 'libsqlcipher\.so\.0 => /usr/local/lib/libsqlcipher\.so\.0' \
     && ! ldd /sendora | grep -q 'libsqlite3'
 
-FROM debian:trixie-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0
+FROM debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979
 ARG VERSION=0.3.0-dev
 ARG REVISION=unknown
 LABEL org.opencontainers.image.title="Sendora" \
